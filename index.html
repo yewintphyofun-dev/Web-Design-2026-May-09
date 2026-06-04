@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Week Adventures</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="MainMenu">
+        <div class="headerMenu">
+            <h1>Unforgettable Golden Week Adventures</h1>
+            <img src="images/profile.jpg" alt="" class="profileImg"> 
+        </div>
+    </div>
+    <br>
+    <div class="visitPlaceContainer">
+        <h1 class="SecondHeading">Top Picks for Your Trip</h1>
+        <div class="No1Container">
+            <div class="VisitImg">
+                <img src="images/No1.jpg" alt="" class="VisitImage">
+            </div>
+            <div class="DescriptionForImg">
+                <h3>Ashikaga Flower Park</h3>
+                <p class="DetailDescription">If you want to experience the true beauty of Wisteria, Ashikaga Flower Park is a must-visit destination. Easily accessible from Tokyo, the park hosts the enchanting 'Wisteria Stories' festival every year during Golden Week. You can witness over 350 Wisteria trees in a stunning palette of blue, pink, white, and yellow. Walking through the 80-meter-long flower tunnel feels like stepping into a dream world.</p>
+                <a href=""><button class="SeeMoreButton">See More</button></a>
+            </div>
+        </div>
+
+         <div class="No1Container">
+             <div class="DescriptionForImg">
+                <h3>Kiyomizu-dera Temple (Kyoto)</h3>
+                <p class="DetailDescription">Experience the timeless elegance of Kyoto at Kiyomizu-dera, one of Japan's most iconic Buddhist temples. Famous for its massive wooden stage that offers breathtaking panoramic views of the city and surrounding cherry blossoms, this UNESCO World Heritage site is a masterpiece of ancient architecture. Walking through its historic grounds, especially during the vibrant spring season, allows you to immerse yourself in the deep spiritual and cultural heritage of Japan.</p>
+                <a href=""><button class="SeeMoreButton">See More</button></a>
+            </div>
+            <div class="VisitImg">
+                <img src="images/No2.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="No1Container">
+            <div class="VisitImg">
+                <img src="images/No3.jpg" alt="">
+            </div>
+            <div class="DescriptionForImg">
+                <h3>Super Nintendo World - Universal Studios Japan</h3>
+                <p class="DetailDescription">Step into the vibrant and interactive world of your favorite games at Super Nintendo World in Universal Studios Japan. This immersive land brings the Mushroom Kingdom to life with cutting-edge rides like Mario Kart: Koopa's Challenge and the delightful Yoshi's Adventure. Whether you're collecting virtual coins with a Power-Up Band or enjoying themed treats at Kinopio's Cafe, it’s a high-energy destination that offers fun for all ages. Experience the thrill of living inside a video game right here in Osaka!</p>
+                <a href=""><button class="SeeMoreButton">See More</button></a>
+            </div>
+        </div>
+
+         <div class="No1Container"> 
+            <div class="DescriptionForImg">
+                <h3>Hakone - Lake Ashi and Mt. Fuji Views</h3>
+                <p class="DetailDescription">Escape to the serene beauty of Hakone, a premier hot spring resort town famous for its stunning views of Mt. Fuji. Take a scenic cruise across the crystal-clear waters of Lake Ashi, where you can admire the iconic red 'torii' gate of Hakone Shrine standing gracefully at the water's edge. Known for its relaxing 'onsen' (hot springs), breathtaking mountain landscapes, and the charming Hakone Tozan Railway, this destination offers a perfect blend of nature and tranquility. It is an ideal getaway to rejuvenate your soul during the Golden Week holidays.</p>
+                <a href=""><button class="SeeMoreButton">See More</button></a>
+            </div>
+            <div class="VisitImg">
+                <img src="images/No4.jpg" alt="">
+            </div>
+        </div>
+
+         <div class="No1Container">
+            <div class="VisitImg">
+                <img src="images/No5.jpg" alt="">
+            </div>
+            <div class="DescriptionForImg">
+                <h3>Okinawa Islands - Japan’s Tropical Paradise</h3>
+                <p class="DetailDescription">Discover a different side of Japan in the tropical paradise of Okinawa. Known for its crystal-clear turquoise waters, white sandy beaches, and vibrant coral reefs, Okinawa is the ultimate destination for sun seekers and adventure lovers alike. Beyond its stunning coastline, you can explore the rich cultural heritage of the Ryukyu Kingdom, visit historic Shuri Castle, or dive into a world-class underwater experience. Whether you're relaxing by the sea or enjoying unique Okinawan cuisine, this island getaway offers a perfect tropical escape to wrap up your Golden Week journey.</p>
+                <a href=""><button class="SeeMoreButton">See More</button></a>
+            </div>
+        </div>
+    </div>
+    <div id="travelCarousel" class="carousel slide" data-bs-ride="carousel">
+  <!-- အောက်ခြေက အစက်လေးများ (Indicators) -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2"></button>
+    <!-- ပုစ္ဆာထဲက ၅ ခုမြောက် (Fifth) အထိဆိုရင် နောက်ထပ် ၂ ခု ထပ်တိုးပါ -->
+  </div>
+
+  <!-- ပြသမည့် ပုံများ (Slides) -->
+  <div class="carousel-inner">
+    <!-- ပထမပုံ -->
+    <div class="carousel-item active">
+      <div class="image-frame">
+        <img src="images/jpspring1.jpg" class="d-block w-100" alt="Ashikaga Flower Park">
+        <div class="carousel-caption d-none d-md-block">
+        </div>
+      </div>
+    </div>
+    <!-- ဒုတိယပုံ -->
+    <div class="carousel-item">
+      <div class="image-frame">
+        <img src="images/jpspring3.jpg" class="d-block w-100" alt="Kiyomizu-dera">
+        <div class="carousel-caption d-none d-md-block">
+        </div>
+      </div>
+    </div>
+    <!-- တတိယပုံ -->
+    <div class="carousel-item">
+      <div class="image-frame">
+        <img src="images/jpspring2.jpg" class="d-block w-100" alt="Kiyomizu-dera">
+        <div class="carousel-caption d-none d-md-block">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ဘယ်/ညာ ခလုတ်များ (Controls) -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+    <!--footer path-->
+    <div class="footerContainer">
+        <div class="footer">
+            <img src="images/profile.jpg" alt="" class="profileImg footerImg"> 
+            <p>Thank for visiting my website</p>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
